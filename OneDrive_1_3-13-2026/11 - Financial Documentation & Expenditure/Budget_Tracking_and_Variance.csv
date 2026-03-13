@@ -1,0 +1,67 @@
+Phase,Budget_Category,Estimated_Hours_Low,Estimated_Hours_High,Estimated_Cost_Low,Estimated_Cost_High,Actual_Hours,Actual_Cost,Variance_Hours,Variance_Cost,Variance_Percent,Status,Notes
+Phase 1 - Discovery,Stakeholder Workshop Facilitation,20,25,1700,2125,22,1870,2,170,8.0%,Complete,Within range. Slightly more time required to capture the complexity of the master keying and variations workflow requirements.
+Phase 1 - Discovery,Current-State Process Analysis,10,12,850,1020,11,935,1,85,8.3%,Complete,Within range. Analysis of the Excel costing workbook structure was more involved than anticipated due to multiple workbook versions.
+Phase 1 - Discovery,Market Research and Alternatives Evaluation,8,10,680,850,9,765,1,85,11.1%,Complete,Within range. Additional time spent evaluating two additional commercial software products at Cemac's request.
+Phase 1 - Discovery,System Architecture Planning,12,15,1020,1275,13,1105,1,85,7.1%,Complete,Within range.
+Phase 1 - Discovery,Feature Specification Document,15,18,1275,1530,17,1445,2,170,11.8%,Complete,Within range. Additional detail required for the 14-report-type specification and master keying module.
+Phase 1 - Discovery,User Role Definition and Access Control Planning,8,10,680,850,8,680,0,0,0.0%,Complete,On estimate.
+Phase 1 - Discovery,UI/UX Wireframing,10,12,850,1020,11,935,1,85,8.3%,Complete,Within range.
+Phase 1 - Discovery,Risk Assessment and Dependency Mapping,7,8,595,680,7,595,0,0,0.0%,Complete,On estimate.
+Phase 1 - Discovery,PHASE 1 TOTAL,90,110,7650,9350,98,8330,8,680,8.2%,Complete,Phase 1 completed within the estimated range. Total actual hours 98 against low estimate 90 and high estimate 110.
+Phase 2 - Database Design,Entity-Relationship Diagram Development,15,18,1275,1530,16,1360,1,85,6.3%,Complete,Within range.
+Phase 2 - Database Design,Core Schema Design,20,25,1700,2125,22,1870,2,170,9.1%,Complete,Within range. Schema accommodating the 14+ report types and revision history required additional table structure work.
+Phase 2 - Database Design,Relational Integrity and Foreign Keys,8,10,680,850,9,765,1,85,11.1%,Complete,Within range.
+Phase 2 - Database Design,Revision History and Audit Log Schema,10,12,850,1020,11,935,1,85,9.1%,Complete,Within range.
+Phase 2 - Database Design,Performance Optimisation - Indexing Strategy,8,10,680,850,8,680,0,0,0.0%,Complete,On estimate.
+Phase 2 - Database Design,Data Migration Schema Mapping,10,12,850,1020,11,935,1,85,9.1%,Complete,Within range. Mapping from multiple Excel workbook formats required additional field analysis.
+Phase 2 - Database Design,Database Security Design,9,13,765,1105,10,850,1,85,10.0%,Complete,Within range.
+Phase 2 - Database Design,PHASE 2 TOTAL,80,100,6800,8500,87,7395,7,595,8.1%,Complete,Phase 2 completed within the estimated range. Total actual hours 87 against low estimate 80 and high estimate 100.
+Phase 3 - Development,Authentication Module,20,25,1700,2125,22,1870,2,170,9.1%,Complete,Within range. Password reset email integration added minor additional development time.
+Phase 3 - Development,User Management Module,15,18,1275,1530,16,1360,1,85,6.3%,Complete,Within range.
+Phase 3 - Development,Project Management Module,20,22,1700,1870,21,1785,1,85,4.8%,Complete,Within range.
+Phase 3 - Development,Door Scheduling Module,30,35,2550,2975,32,2720,2,170,6.3%,Complete,Within range. Additional field types required for fire door specification attributes.
+Phase 3 - Development,Hardware Scheduling Module,30,35,2550,2975,33,2805,3,255,9.1%,Complete,Within range.
+Phase 3 - Development,Excel Import/Export Module,25,30,2125,2550,28,2380,3,255,10.7%,Complete,Within range. Template processing required additional development effort to handle variations in Excel file structures from different sources.
+Phase 3 - Development,Purchase Order Module,20,25,1700,2125,22,1870,2,170,9.1%,Complete,Within range.
+Phase 3 - Development,Supply and Delivery Tracking Module,20,22,1700,1870,21,1785,1,85,4.8%,Complete,Within range.
+Phase 3 - Development,Report Engine - BOQ (Cost Sell Unpriced),25,28,2125,2380,26,2210,1,85,3.8%,Complete,Within range. PDF generation required additional formatting work for complex hardware schedule layouts.
+Phase 3 - Development,Report Engine - DXD (Cost Sell Unpriced),20,22,1700,1870,21,1785,1,85,4.8%,Complete,Within range.
+Phase 3 - Development,Report Engine - Combined and Variation Variants,15,18,1275,1530,16,1360,1,85,6.3%,Complete,Within range.
+Phase 3 - Development,Report Engine - Product Supply Report,10,12,850,1020,11,935,1,85,9.1%,Complete,Within range.
+Phase 3 - Development,Master Keying Module,20,22,1700,1870,22,1870,2,170,9.1%,Complete,At high end of estimate. Master keying schedule logic was more complex than anticipated due to the variety of keying system configurations used in practice.
+Phase 3 - Development,Variations Module,15,18,1275,1530,17,1445,2,170,11.8%,Complete,Within range.
+Phase 3 - Development,Revision Log Module,10,12,850,1020,11,935,1,85,9.1%,Complete,Within range.
+Phase 3 - Development,Inventory Management Module,15,18,1275,1530,16,1360,1,85,6.3%,Complete,Within range.
+Phase 3 - Development,Supplier Management Module,10,12,850,1020,11,935,1,85,9.1%,Complete,Within range.
+Phase 3 - Development,Architect and Client Management Module,8,10,680,850,9,765,1,85,11.1%,Complete,Within range.
+Phase 3 - Development,Technical Support Module - Live Chat Integration,10,12,850,1020,11,935,1,85,9.1%,Complete,Within range. Integration with the selected live chat provider was straightforward.
+Phase 3 - Development,Support Ticket System,10,12,850,1020,11,935,1,85,9.1%,Complete,Within range.
+Phase 3 - Development,Email Service Integration,8,10,680,850,9,765,1,85,11.1%,Complete,Within range.
+Phase 3 - Development,Application Security - RBAC and Data Isolation,15,18,1275,1530,16,1360,1,85,6.3%,Complete,Within range.
+Phase 3 - Development,Front-End UI Development,20,22,1700,1870,21,1785,1,85,4.8%,Complete,Within range.
+Phase 3 - Development,Performance Optimisation and Code Review,9,10,765,850,9,765,0,0,0.0%,Complete,On estimate.
+Phase 3 - Development,PHASE 3 TOTAL,400,460,34000,39100,432,36720,32,2720,7.4%,Complete,Phase 3 completed within the estimated range. Total actual hours 432 against low estimate 400 and high estimate 460.
+Phase 4 - Testing,Test Plan Preparation and Test Case Documentation,8,10,680,850,9,765,1,85,11.1%,Complete,Within range.
+Phase 4 - Testing,Functional Testing - All Modules,10,12,850,1020,11,935,1,85,9.1%,Complete,Within range. 14 report types each required individual functional testing scenarios.
+Phase 4 - Testing,Integration Testing - Third-Party Integrations,6,8,510,680,7,595,1,85,14.3%,Complete,Within range. Live chat integration testing required additional scenarios to cover edge cases.
+Phase 4 - Testing,User Acceptance Testing Facilitation,6,8,510,680,7,595,1,85,14.3%,Complete,Within range. UAT surfaced 12 defects requiring resolution before sign-off.
+Phase 4 - Testing,Training Material Preparation,5,6,425,510,5,425,0,0,0.0%,Complete,On estimate.
+Phase 4 - Testing,Training Session Delivery,5,6,425,510,6,510,1,85,16.7%,Complete,At high end. An additional training session was required to cover the master keying module in sufficient depth.
+Phase 4 - Testing,PHASE 4 TOTAL,40,50,3400,4250,45,3825,5,425,11.0%,Complete,Phase 4 completed within the estimated range. Total actual hours 45 against low estimate 40 and high estimate 50.
+Project Management,Project Planning and Schedule Management,8,10,680,850,9,765,1,85,11.1%,Complete,Within range.
+Project Management,Stakeholder Communication and Reporting,8,10,680,850,9,765,1,85,11.1%,Complete,Within range.
+Project Management,Risk and Issue Management,6,8,510,680,7,595,1,85,14.3%,Complete,Within range. Three formal risk escalations managed during the engagement.
+Project Management,Scope and Change Management,8,12,680,1020,9,765,1,85,11.1%,Complete,Within range. Two formal change requests were processed during the engagement.
+Project Management,PROJECT MANAGEMENT TOTAL,30,40,2550,3400,34,2890,4,340,11.8%,Complete,Within range. Total actual hours 34 against low estimate 30 and high estimate 40.
+OVERALL TOTALS,ALL PHASES - DEVELOPMENT CONTRACT,640,760,54400,64600,696,59160,56,4760,8.1%,Complete,Total engagement completed within the estimated range. Actual hours 696 vs low 640 vs high 760. Actual cost $59160 vs low $54400 vs high $64600. All variance is within the estimated range - no cost overrun occurred.
+Infrastructure - Year 1,Cloud Web Application Hosting,N/A,N/A,1200,2400,N/A,1800,N/A,0,0.0%,Active - Ongoing,Annual hosting subscription. Actual at midpoint of estimate.
+Infrastructure - Year 1,Managed Database Hosting,N/A,N/A,600,1200,N/A,900,N/A,0,0.0%,Active - Ongoing,Managed database service. Actual at midpoint of estimate.
+Infrastructure - Year 1,Backup Services,N/A,N/A,300,600,N/A,450,N/A,0,0.0%,Active - Ongoing,Automated backup service. Actual at midpoint of estimate.
+Infrastructure - Year 1,SSL Certificate,N/A,N/A,100,250,N/A,175,N/A,0,0.0%,Active - Ongoing,Annual SSL certificate.
+Infrastructure - Year 1,Domain Registrations,N/A,N/A,50,110,N/A,80,N/A,0,0.0%,Active - Ongoing,app.building.com.au and building.com.au domains.
+Third-Party Services - Year 1,Live Chat Service,N/A,N/A,300,600,N/A,450,N/A,0,0.0%,Active - Ongoing,Annual live chat widget subscription.
+Third-Party Services - Year 1,Email Delivery Service,N/A,N/A,120,360,N/A,240,N/A,0,0.0%,Active - Ongoing,Transactional email service.
+Third-Party Services - Year 1,Excel Processing Library,N/A,N/A,0,500,N/A,250,N/A,0,0.0%,Active - Ongoing,Software library licence for Excel processing functionality.
+Maintenance - Year 1,Post-Delivery Maintenance Agreement,N/A,N/A,5100,10200,N/A,7650,N/A,0,0.0%,Active - Ongoing,Annual maintenance and support agreement with development partner.
+INFRASTRUCTURE AND SERVICES TOTAL,All Ongoing Costs - Year 1,N/A,N/A,7770,15320,N/A,11995,N/A,0,0.0%,Active - Ongoing,Total ongoing costs for Year 1 of operation. Within estimated range.
+GRAND TOTAL,All Costs - Development Plus Year 1 Operations,640,760,62170,79920,696,71155,56,4760,8.1%,Complete/Ongoing,Grand total of all development and Year 1 operational costs. Actual outcome well within the estimated range.
